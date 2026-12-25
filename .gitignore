@@ -1,0 +1,32 @@
+# Dépendances
+node_modules
+
+# Build
+dist
+dist-ssr
+*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Tests / coverage
+coverage
+
+# Éditeurs
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.sw?
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Capacitor (plus tard)
+android
+ios
